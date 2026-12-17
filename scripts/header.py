@@ -115,23 +115,25 @@ def whoami(theme: str) -> str:
 
 
 def about(theme: str) -> str:
+    """The "about me" card, as wide as the README row."""
     t = THEMES[theme]
+    wrap = int((WIDTH - 2 * PAD - 20) / CHAR)
     items, y = [], BODY_Y + 14
     for i, item in enumerate(ABOUT):
-        rows = textwrap.wrap(item, L["wrap"])
+        rows = textwrap.wrap(item, wrap)
         group = [f'<text x="{PAD}" y="{y}" class="mono" font-size="14" fill="{t["levels"][3]}">›</text>']
         for k, row in enumerate(rows):
             group.append(f'<text x="{PAD + 20}" y="{y + k * LINE}" class="mono" font-size="14" fill="{t["text"]}">{esc(row)}</text>')
         items.append(f'<g class="in" style="animation-delay:{0.4 + i * 0.25:.2f}s">{"".join(group)}</g>')
         y += len(rows) * LINE + ITEM_GAP
-    return card(t, L["right_w"], HEIGHT, "$ cat about.md", "\n".join(items), "About: " + "; ".join(ABOUT),
-                side="right")
+    height = y - ITEM_GAP - LINE + 6 + PAD
+    return card(t, WIDTH, height, "$ cat about.md", "\n".join(items), "About: " + "; ".join(ABOUT))
 
 
 if __name__ == "__main__":
     out = Path(__file__).resolve().parent.parent / "assets"
     for theme in THEMES:
-        for name, fn in (("header", whoami), ("about", about)):
+        for name, fn in (("about", about),):
             (out / f"{name}-{theme}.svg").write_text(fn(theme), encoding="utf-8")
             print("wrote", f"assets/{name}-{theme}.svg")
     print({k: round(v, 1) if isinstance(v, float) else v for k, v in L.items()}, "height", HEIGHT)
