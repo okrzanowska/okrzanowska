@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="156" viewBox="0 0 900 156" role="img" aria-label="LinkedIn: linkedin.com/in/okrzanowska">
+<style>
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  .in { opacity: 0; animation: in .45s ease-out forwards; }
+  @keyframes in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  .pop { opacity: 0; transform-box: fill-box; transform-origin: center;
+         animation: pop .35s ease-out forwards; }
+  @keyframes pop { from { opacity: 0; transform: scale(.4); } to { opacity: 1; transform: scale(1); } }
+  @media (prefers-reduced-motion: reduce) { .in, .pop { animation: none; opacity: 1; } }
+</style>
+<g transform="translate(0 0)">
+<rect x="1" y="1" width="898" height="136" rx="14" fill="#0e0b16" stroke="#2c2340" stroke-width="2"/>
+<text x="28" y="44" class="mono" font-size="14" fill="#9a8fb0">$ open linkedin</text>
+<g class="in" style="animation-delay:.3s"><text x="28" y="86" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#e9e1f5">LinkedIn</text><text x="28" y="112" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#ff6ec7">linkedin.com/in/okrzanowska</text></g>
+<rect class="pop" style="animation-delay:0.80s" x="854" y="68" width="5" height="5" rx="1" fill="#ff6ec7"/>
+<rect class="pop" style="animation-delay:0.85s" x="860" y="68" width="5" height="5" rx="1" fill="#ff6ec7"/>
+<rect class="pop" style="animation-delay:0.90s" x="866" y="68" width="5" height="5" rx="1" fill="#ff6ec7"/>
+<rect class="pop" style="animation-delay:0.80s" x="860" y="74" width="5" height="5" rx="1" fill="#ff6ec7"/>
+<rect class="pop" style="animation-delay:0.85s" x="866" y="74" width="5" height="5" rx="1" fill="#ff6ec7"/>
+<rect class="pop" style="animation-delay:0.70s" x="854" y="80" width="5" height="5" rx="1" fill="#ff6ec7"/>
+<rect class="pop" style="animation-delay:0.80s" x="866" y="80" width="5" height="5" rx="1" fill="#ff6ec7"/>
+<rect class="pop" style="animation-delay:0.60s" x="848" y="86" width="5" height="5" rx="1" fill="#ff6ec7"/>
+<rect class="pop" style="animation-delay:0.50s" x="842" y="92" width="5" height="5" rx="1" fill="#ff6ec7"/>
+</g>
+</svg>
