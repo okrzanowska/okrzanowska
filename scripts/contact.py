@@ -10,7 +10,7 @@ from theme import BODY_Y, MONO, PAD, THEMES, WIDTH, card, esc
 
 # (file name, prompt, title, address shown on the card)
 CONTACTS = [
-    ("linkedin", "$ open linkedin", "LinkedIn", "linkedin.com/in/okrzanowska"),
+    ("linkedin", "$ open linkedin", "LinkedIn", "linkedin.com/in/oliwia-krzanowska"),
 ]
 
 W = WIDTH  # one card per row, as wide as the others
