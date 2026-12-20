@@ -5,10 +5,10 @@ from pathlib import Path
 from theme import BODY_Y, MONO, PAD, THEMES, WIDTH, card, esc
 
 STACK = [
-    ("ai/ml", ["Python", "PyTorch", "scikit-learn", "pandas", "NumPy", "OpenCV", "LLM / RAG"]),
-    ("backend", ["FastAPI", "SQLAlchemy", "SQL"]),
+    ("ai/ml", ["Python", "pandas", "PyTorch", "LLM / RAG"]),
+    ("backend", ["FastAPI", "SQL"]),
     ("web", ["TypeScript", "Angular"]),
-    ("tools", ["Git", "GitHub Actions", "Linux"]),
+    ("tools", ["Git", "Linux"]),
 ]
 
 CHAR = 8.4  # approximate width of one monospace character at 14 px

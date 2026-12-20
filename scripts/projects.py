@@ -16,8 +16,8 @@ PROJECTS = [
      ["Python", "no runtime deps", "Ollama", "OpenAI API"]),
     ("deep-empath", "thesis project",
      "Facial emotion classification, Action Units and Grad-CAM explanations. "
-     "The code will be published after the thesis defence.",
-     ["Python", "PyTorch", "Py-Feat", "FastAPI"]),
+     "Code available on request; public after the thesis defence.",
+     ["Python", "PyTorch", "Grad-CAM", "FastAPI"]),
 ]
 
 W = (WIDTH - GUTTER) / 2  # two cards per row
